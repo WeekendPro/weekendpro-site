@@ -38,7 +38,7 @@ const { title, description, status, meta, href } = Astro.props;
   }
 
   .card:hover {
-    border-color: rgba(255, 255, 255, 0.16);
+    border-color: var(--border-card-hover);
   }
 
   .card-inner {
@@ -63,7 +63,7 @@ const { title, description, status, meta, href } = Astro.props;
 
   .badge--live {
     background: var(--accent);
-    color: #fff;
+    color: var(--text-on-accent);
   }
 
   .badge--coming-soon {
