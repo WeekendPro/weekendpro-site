@@ -1,0 +1,61 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base
+  title="About"
+  description="Weekend Pro is a one-person studio run by Luis Alejo, shipping real products on nights and weekends."
+>
+  <section class="about">
+    <h1>Built after hours.</h1>
+    <div class="body">
+      <p>
+        I'm Luis Alejo. I build software during the day and ship my own projects
+        on nights and weekends. WeekendPro is the studio imprint for that work.
+      </p>
+      <p>
+        The goal isn't to stay small. It's to build real things —
+        thoughtfully, without outside pressure — and grow them into something lasting.
+      </p>
+      <p>
+        First project: <a href="/work/vanishing-tiles">Vanishing Tiles</a>,
+        a memory-and-speed puzzle game for web and iOS.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .about {
+    padding: 72px 28px 80px;
+    max-width: 560px;
+  }
+
+  h1 {
+    font-size: 46px;
+    color: var(--text);
+    margin-bottom: 40px;
+  }
+
+  .body {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .body p {
+    font-size: 15px;
+    color: var(--text-muted);
+    line-height: 1.75;
+  }
+
+  .body a {
+    color: var(--text);
+    border-bottom: 0.5px solid var(--border-card);
+    padding-bottom: 1px;
+    transition: border-color 0.15s;
+  }
+
+  .body a:hover {
+    border-color: var(--text-muted);
+  }
+</style>
